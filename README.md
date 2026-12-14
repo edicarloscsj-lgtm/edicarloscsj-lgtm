@@ -1,16 +1,20 @@
-## Hi there 👋
+# Olá, eu sou o Edicarlos 👋
 
-<!--
-**edicarloscsj-lgtm/edicarloscsj-lgtm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Técnico de Segurança do Trabalho em **Camaçari-BA**. Crio **sistemas simples e sites no-code para pequenos negócios** — ferramentas práticas para organizar inspeções, vendas e a presença online, sem complicação.
 
-Here are some ideas to get you started:
+## Projetos em destaque
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Check-Fire-PRO** — checklist e inspeção de sistemas de combate a incêndio. [Ver demo](https://check-fire-pro.vercel.app)
+- **Inspe-o-Pro** — inspeções em campo com dashboard de ativos, conformidade e relatório em PDF. [Ver demo](https://edicarloscsj-lgtm.github.io/Inspe-o-Pro/)
+- **Simulador-SCI** — simulador de sistemas de combate a incêndio (SCI). [Ver demo](https://edicarloscsj-lgtm.github.io/Simulador-SCI/)
+- **Achei-no-Meli---Link-na-Bio** — página de link na bio com ofertas selecionadas. [Ver demo](https://edicarloscsj-lgtm.github.io/Achei-no-Meli---Link-na-Bio/)
+- **TalentScoreAI** — análise de currículos com pontuação. [Ver demo](https://edicarloscsj-lgtm.github.io/TalentScoreAI/)
+- **Controle-de-placas** — painel para controlar placas QR, estoque, vendas e ativações. [Ver demo](https://edicarloscsj-lgtm.github.io/Controle-de-placas/)
+- **Logo-em-codigo** — ferramentas gratuitas no navegador para criar logos e artes. [Ver demo](https://logo-em-codigo.vercel.app)
+
+## Quer um sistema simples para o seu negócio?
+
+Faço implantação e suporte de ferramentas como as acima para pequenas empresas e profissionais autônomos.
+
+- WhatsApp: [(71) 99275-6180](https://wa.me/5571992756180)
+- E-mail: [edicarloscsj@gmail.com](mailto:edicarloscsj@gmail.com)
